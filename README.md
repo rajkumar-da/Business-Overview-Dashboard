@@ -32,3 +32,10 @@ Raw Data → SQL Data Cleaning → Python Business Logic & Conditions → Power 
 
 ## Objective
 To transform raw business data into actionable insights using SQL, Python, and Power BI.
+## Dashboard Preview
+
+### Revenue Dashboard
+![Revenue Dashboard](Screenshot%202026-12-22%20165906.png)
+
+### Customer Dashboard
+![Customer Dashboard](Screenshot%202026-12-22%20165929.png)
